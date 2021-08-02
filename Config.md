@@ -51,6 +51,8 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "client_secret":"pDmb6Gsg2qPV-w5vpHxJBeKI",
     "cloudflare":"https://main.example.workers.dev",
     "kill_switch":false,
+	"prefer_mkv": false,
+	"prefer_mp4": true,
     "refresh_token":"1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
     "secret_key":"example",
     "service_accounts":[
@@ -214,6 +216,22 @@ A cloudflare worker URL used to mirror streams into cloudflare's lightning fast 
 
 ```
 "cloudflare": ""
+```
+
+## `prefer_mkv`
+
+Determines if an `.mkv` video is the default quality when `transcoded` is enabled
+
+```
+"prefer_mkv": false
+```
+
+## `prefer_mp4`
+
+Determines if an `.mp4` video is the default quality when `transcoded` is enabled
+
+```
+"prefer_mp4": true
 ```
 
 ## `refresh_token`
