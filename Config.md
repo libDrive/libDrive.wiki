@@ -89,6 +89,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "ui_config":{
         "title":"libDrive",
         "icon":"https://avatars.githubusercontent.com/u/75073550?v=4",
+        "icon_on_nav": false,
         "range":"16"
     }
 }
@@ -332,10 +333,12 @@ A config that affects the frontend of libDrive.
 "ui_config":{
     "title":"libDrive",
     "icon":"https://avatars.githubusercontent.com/u/75073550?v=4",
+    "icon_on_nav": false,
     "range":"16"
 }
 
 # title: the name displayed on the website
 # icon: any image URL that will be used as the website's favicon
+# icon_on_nav: include the icon on the navbar. If disabled, the navbar will have use the title text
 # range: the number of posters displayed on the home and search pages
 ```
