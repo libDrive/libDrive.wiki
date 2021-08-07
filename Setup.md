@@ -50,7 +50,7 @@ Linux/MacOS:
 Windows:
 
 - Run the following in a terminal `python -m waitress --listen 0.0.0.0:31145 main:app`
-- You'll also need to make sure the correct ports are being forwarded (the port will be shown in the console, it defaults to 8080)
+- You'll also need to make sure the correct ports are being forwarded (port 31145)
 
 # Heroku setup
 
