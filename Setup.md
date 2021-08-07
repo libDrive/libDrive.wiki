@@ -85,10 +85,11 @@ Now that your config is ready, click the below button to deploy to Heroku, then 
 
 Click deploy, now you're done!
 
-
 ## Optional steps
 
-Another caveat of Heroku hosting is that the app is volatile, meaning every time the app restarts (which is every 24 hours) all the new data made is reset. This means any metadata gathered is deleted and any updates made to the config is removed. To combat this I have added an option to store the config and metadata in a Google Drive folder. To enable this feature create a Heroku 'config var' named `LIBDRIVE_CLOUD` and set the value to any empty folder's ID. Make sure not to modify any of the files made in it.
+Heroku apps are forced to sleep and turn off when there is no activity in 30 minutes, to prevent this from happening I have added a `PINGER` variable, the pinger will make a request to your app in an interval to prevent it from sleeping. Set the `PINGER` variable to the URL of the heroku app to enable it (e.g. `https://APP_NAME.herokuapp.com`). You can also set the `PINGER_INTERVAL` (default is 900 seconds, which is 15 minutes).
+
+Another caveat of Heroku hosting is that the app is volatile, meaning every time the app restarts all the new data made is reset. This means any metadata gathered is deleted and any updates made to the config is removed. To combat this I have added an option to store the config and metadata in a Google Drive folder. To enable this feature create a Heroku 'config var' named `LIBDRIVE_CLOUD` and set the value to any empty folder's ID. Make sure not to modify any of the files made in it.
 
 # Video guide
 
