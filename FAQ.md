@@ -18,3 +18,5 @@ So, what can you do?
 If you're using Heroku, libDrive automatically updates! Just make sure the `LIBDRIVE_VERSION` environment variable is set to `latest`.
 
 If you're deploying it on a local setup, you need to download the latest release from https://github.com/libDrive/libDrive/releases/latest and manually replace files.
+
+You can also specify which version to use, for example setting `LIBDRIVE_VERSION` to `v1.4.0` will set the version to `v1.4.0` permanently.
