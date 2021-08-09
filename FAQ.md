@@ -12,3 +12,9 @@ So, what can you do?
 - Use an external player, on the video's view page, there is an `External Player` button, clicking it will open a menu with a list of video players which will open the video in the external player, this method has a 100% success rate. I recommend [VLC player](https://www.videolan.org)
 - Use a different browser; [Microsoft Edge](https://www.microsoft.com/en-us/edge) is the browser to use, it has the most video codecs support, but once again, doesn't always work.
 - Upload different video codecs to Google Drive, either upload videos with codecs supported by your browser, or upload mp4 videos which are safer.
+
+## How do I update?
+
+If you're using Heroku, libDrive automatically updates! Just make sure the `LIBDRIVE_VERSION` environment variable is set to `latest`.
+
+If you're deploying it on a local setup, you need to download the latest release from https://github.com/libDrive/libDrive/releases/latest and manually replace files.
