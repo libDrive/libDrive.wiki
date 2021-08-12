@@ -13,7 +13,6 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
         {
             "username":"USER_1",
             "password":"PASS_1",
-            "pic":"https://i.ibb.co/3WNmpb0/Logo.png",
             "auth":"z1w5o1na3v843um9ktr2km9et0shx1ebgh4dmfgorth6ivao71"
         },
         {
@@ -26,6 +25,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
             ]
         }
     ],
+    "adult": false,
     "arcio":"4Q2EAT9P",
     "auth":true,
     "build_interval":360,
@@ -44,6 +44,7 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
                 "q59pl7melx3qy3ikj2w38pxp2cpz5tkgfn9o9sxvyrv5hfk6yx"
             ],
             "language":"en",
+            "adult" false,
             "anilist":false
         }
     ],
@@ -134,6 +135,14 @@ A list of accounts formatted in JSON containing a username, password, authentica
 # whitelist: an optional field which includes a list of folder IDs that a user can access. An empty list means the user cannot access anything
 ```
 
+## `adult`
+
+Allow adult content from TMDB and Anilist
+
+```
+"adult": false
+```
+
 ## `arcio` (optional)
 
 An [arc.io](https://arc.io) widget ID, it embeds your arc.io widget to the app. Use `dev` as the value to use my arc.io code and support me!
@@ -217,6 +226,14 @@ A cloudflare worker URL used to mirror streams into cloudflare's lightning fast 
 
 ```
 "cloudflare": ""
+```
+
+## `language`
+
+Set the default language for trailers and TMDB scraping. Use [ISO 639-1 strings](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). The language can be overridden per category too
+
+```
+"language": "en"
 ```
 
 ## `prefer_mkv`
@@ -333,7 +350,11 @@ A config that affects the frontend of libDrive.
 "ui_config":{
     "title":"libDrive",
     "icon":"https://avatars.githubusercontent.com/u/75073550?v=4",
-    "icon_on_nav": false,
+    "icon_on_nav":false,
+    "custom_button":{
+        "text":"Custom Button",
+        "url":"https://google.com"
+    },
     "range":"16"
 }
 
@@ -341,4 +362,5 @@ A config that affects the frontend of libDrive.
 # icon: any image URL that will be used as the website's favicon
 # icon_on_nav: include the icon on the navbar. If disabled, the navbar will have use the title text
 # range: the number of posters displayed on the home and search pages
+# custom_button: the custom button will appear under the account menu, clicking it will open the URL provided
 ```
