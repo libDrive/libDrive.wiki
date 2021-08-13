@@ -51,10 +51,12 @@ A more in depth tutorial can be found in the [setup wiki](https://github.com/lib
     "client_id":"123456789012-gyj2sm7lwz28wthzlt8kuttlsntyajlh.apps.googleusercontent.com",
     "client_secret":"pDmb6Gsg2qPV-w5vpHxJBeKI",
     "cloudflare":"https://main.example.workers.dev",
-    "kill_switch":false,
-	"prefer_mkv": false,
-	"prefer_mp4": true,
+    "fetch_assets":false,
+    "language":"en",
+    "prefer_mkv": false,
+    "prefer_mp4": true,
     "refresh_token":"1//vNlw3nF8DzRyIn7lVKbF1qucZ-wtUH38iLJEcwepW7iwPOZ138fPFg8nBqnFOTc4Ho-fmXIpKxtRMIlxvFsHR2oEgkN7LdclUYThF",
+    "remove_duplicates":false,
     "secret_key":"example",
     "service_accounts":[
         {
@@ -228,6 +230,14 @@ A cloudflare worker URL used to mirror streams into cloudflare's lightning fast 
 "cloudflare": ""
 ```
 
+## `fetch_assets`
+
+Enable/disable reading a video's parent directory to find subtitles and other qualities for that video. Subtitle searching works for both shows and movies, but quality searching only works for movies.
+
+```
+"language": "en"
+```
+
 ## `language`
 
 Set the default language for trailers and TMDB scraping. Use [ISO 639-1 strings](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). The language can be overridden per category too
@@ -258,6 +268,14 @@ A secret authorization code given by Google, it never expires and is used to cre
 
 ```
 "refresh_token": ""
+```
+
+## `remove_duplicates`
+
+Determines whether duplicate media should be hidden from the browse pages
+
+```
+"remove_duplicates": false
 ```
 
 ## `secret_key`
