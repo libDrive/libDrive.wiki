@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-## My video won't load!
+## My video won't load! Or my audio doesn't work!
 
 Getting a `Video load failed` message? Well, this is not a libDrive issue!
 
