@@ -2,9 +2,9 @@
 
 ## My video won't load! Or my audio doesn't work!
 
-Getting a `Video load failed` message? Well, this is not a libDrive issue!
+Getting a `Video load failed` message? Or maybe the audio doesn't work while the video works? Well, this is not a libDrive issue!
 
-Browsers aren't able to play a great majority of video codecs, this is due to copyright and some other complicated issues.
+Browsers aren't able to play a great majority of video and audio codecs, this is due to copyright and some other complicated issues.
 
 So, what can you do?
 
