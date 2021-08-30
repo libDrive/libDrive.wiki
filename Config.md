@@ -278,6 +278,13 @@ Determines whether duplicate media should be hidden from the browse pages
 "remove_duplicates": false
 ```
 
+## `remove_no_poster`
+
+Determines whether media with no banner image are removed from the home page
+
+```
+"remove_no_poster": false
+
 ## `secret_key`
 
 A string with no special characters, it is used as a password to access the admin panel on libDrive
@@ -373,12 +380,14 @@ A config that affects the frontend of libDrive.
         "text":"Custom Button",
         "url":"https://google.com"
     },
+    "hide_news": false,
     "range":"16"
 }
 
 # title: the name displayed on the website
 # icon: any image URL that will be used as the website's favicon
 # icon_on_nav: include the icon on the navbar. If disabled, the navbar will have use the title text
-# range: the number of posters displayed on the home and search pages
 # custom_button: the custom button will appear under the account menu, clicking it will open the URL provided
+# hide_news: hide the news menu from the nav bar
+# range: the number of posters displayed on the home and search pages
 ```
