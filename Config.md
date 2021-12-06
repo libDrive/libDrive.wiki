@@ -284,6 +284,7 @@ Determines whether media with no banner image are removed from the home page
 
 ```
 "remove_no_poster": false
+```
 
 ## `secret_key`
 
