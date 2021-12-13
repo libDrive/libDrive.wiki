@@ -9,9 +9,9 @@ Browsers aren't able to play a great majority of video and audio codecs, this is
 So, what can you do?
 
 - You can enable the [transcoded](https://github.com/libDrive/libDrive/wiki/Config#transcoded) config option, this doesn't always work though. This method only works if Google Drive has transcoded the video. To check if Google Drive has transcoded the video, find the file on Google Drive and play it, if you can play it there you can play it on libDrive.
-- Use an external player, on the video's view page, there is an `External Player` button, clicking it will open a menu with a list of video players which will open the video in the external player, this method has a 100% success rate. I recommend [VLC player](https://www.videolan.org)
-- Use a different browser; [Microsoft Edge](https://www.microsoft.com/en-us/edge) is the browser to use, it has the most video codecs support, but once again, doesn't always work.
-- Upload different video codecs to Google Drive, either upload videos with codecs supported by your browser, or upload mp4 videos which are safer.
+- Use an external player, on the video's view page, there is an `External Player` button, clicking it will open a menu with a list of video players which will open the video in the external player, this method has a 100% success rate. I recommend [PotPlayer](https://potplayer.daum.net) for Windows and [VLC](https://play.google.com/store/apps/details?id=org.videolan.vlc) for Android.
+- Use a different browser; [Microsoft Edge](https://www.microsoft.com/en-us/edge) supports the most video codecs support, but once again, it doesn't always work.
+- Upload different video codecs to Google Drive that are supported by your browser. x264 videos and AAC audios work on almost all browsers.
 
 ## How do I update?
 
