@@ -1,68 +1,67 @@
-# Screenshots
+# Pages
 
 ### Home page
 
 `/browse`
 
-![browse](https://user-images.githubusercontent.com/54410649/127863848-5ae581ef-351a-4961-a8d9-437328cfd550.png)
+![browse](https://user-images.githubusercontent.com/54410649/146178880-0dbb55bf-c5e0-4c90-8d22-cbef02cffaca.png)
 
 ### Category page
 
 `/browse/<category>`
 
-![category](https://user-images.githubusercontent.com/54410649/127863851-9d9aa699-2462-4da7-b7d8-f71a0a6aacb1.png)
+![category](https://user-images.githubusercontent.com/54410649/146178884-0b8d6e24-6975-44d6-9a6d-9715b29e2cc3.png)
 
-### Starred lists page
+### Starred page
 
 `/starred`
 
-![starred](https://user-images.githubusercontent.com/54410649/127863839-f2e0b361-2b0c-4fde-8902-2eefc0f50e96.png)
+![starred](https://user-images.githubusercontent.com/54410649/146178889-352ab0ec-84a3-4d07-8b50-e9f2bc1d541e.png)
 
 ### Search page
 
 `/search/<query>`
 
-![search](https://user-images.githubusercontent.com/54410649/127863853-9cea3e9d-301a-43ab-9298-98f2ad438d3a.png)
+![search](https://user-images.githubusercontent.com/54410649/146178852-7def6249-d9e8-48a0-8eac-dfb837d9f7d9.png)
 
 ### Movie page
 
-`/view/<id>`
+`/view/m/<id>`
 
-![movie](https://user-images.githubusercontent.com/54410649/127863858-363b9493-e705-497d-92aa-d31bb37ffc13.png)
+![movie](https://user-images.githubusercontent.com/54410649/146178860-b456d01d-7b27-4af0-a79d-0ed4029f4508.png)
 
-### TV page
+### TV base page
 
-`/view/<id>`
+`/view/tb/<id>`
 
-![tvb](https://user-images.githubusercontent.com/54410649/127863860-9d8ebc93-45f5-4158-a54a-91e23c96f20d.png)
+![tvb](https://user-images.githubusercontent.com/54410649/146178867-89352893-c521-4e11-a2e8-a233be6189fb.png)
 
 ### TV season page
 
-`/view/<id>`
+`/view/ts/<id>`
 
-![tvs](https://user-images.githubusercontent.com/54410649/127863830-b60c6020-3ae6-410a-a5d6-f12939cc9e96.png)
+![tvs](https://user-images.githubusercontent.com/54410649/146178869-1c8e9204-c9a0-4347-b1a4-4d27b3126d7e.png)
 
 ### Settings page 
 
 `/settings`
 
-![settings](https://user-images.githubusercontent.com/54410649/127863836-df69da33-3d10-4b7b-b07a-f57123c2dc15.png)
+![settings](https://user-images.githubusercontent.com/54410649/146178871-0f8a0009-80cd-4ef6-a77f-0cd095cdfccc.png)
 
 # Themes
 
 ### Light theme
 
-![light](https://user-images.githubusercontent.com/54410649/127863842-3d4cd43e-dc5d-4252-88a6-4404342ac82f.png)
+![light](https://user-images.githubusercontent.com/54410649/146178874-05c0aa59-03c4-4fcc-bc6a-f9a6fbfee6e5.png)
 
 ### Dark theme
 
-![dark](https://user-images.githubusercontent.com/54410649/127863841-833b0b00-ff7d-4585-9e5e-09c356a0f59f.png)
+![dark](https://user-images.githubusercontent.com/54410649/146178873-f537f9f2-dfc4-463c-acb0-1006d737ab6f.png)
 
 ### Dracula theme
 
-![dracula](https://user-images.githubusercontent.com/54410649/127863844-93bcc9a2-a029-46a3-aa12-867d2baeb796.png)
+![dracula](https://user-images.githubusercontent.com/54410649/146178875-c5bacaa6-152f-48c8-9198-744c77af82b0.png)
 
 ### Nord theme
 
-![nord](https://user-images.githubusercontent.com/54410649/127863846-4691af75-5fc3-43c8-bdaa-6042ce4d518f.png)
-
+![nord](https://user-images.githubusercontent.com/54410649/146178879-4156fe28-f282-4e7c-b137-8c33807e4700.png)
